@@ -1,1 +1,103 @@
-coming soon...
+## Text column
+```dart
+  PlutoColumn(
+    title: 'your column title',
+    field: 'your_column_field_name',
+    type: PlutoColumnType.text(
+      readOnly: false,
+    ),
+    width: 200,
+    fixed: PlutoColumnFixed.Left,
+    sort: PlutoColumnSort.None,
+    enableDraggable: true,
+    enableSorting: true,
+    enableContextMenu: true,
+  ),
+```
+* title (required) : A title to be displayed on the screen.
+* field (required) : Unique value in column list.
+* type (required) : Set the column type.
+  - readOnly : Whether to modify. (default false)
+* width : default 200. (minimum 80)
+* fixed : PlutoColumnFixed.Left, PlutoColumnFixed.Right, PlutoColumnFixed.None(default)
+* sort : PlutoColumnSort.Ascending, PlutoColumnSort.Descending, PlutoColumnSort.None(default)
+* enableDraggable : Drag the column to change its position.(default true)
+* enableSorting : Sort by tapping on a column heading.(default true)
+* enableContextMenu : Menu icon to the right of the column heading.(default true)
+
+## Number column
+> Same as Text column except for type
+
+```dart
+  PlutoColumn(
+    title: 'your column title',
+    field: 'your_column_field_name',
+    type: PlutoColumnType.number(
+      readOnly: false,
+      format: '#,###',
+      negative: true,
+      applyFormatOnInit: true,
+    ),
+    width: 200,
+    fixed: PlutoColumnFixed.Left,
+    sort: PlutoColumnSort.None,
+    enableDraggable: true,
+    enableSorting: true,
+    enableContextMenu: true,
+  ),
+```
+* type (required) : Set the column type.
+  - readOnly : Whether to modify. (default false)
+  - format : [intl/NumberFormat](https://pub.dev/documentation/intl/latest/intl/NumberFormat-class.html)
+  - negative : Allow negative numbers. (default false)
+  - applyFormatOnInit : Convert the initial value to fit the Format. (default true)
+
+## Select column
+> Same as Text column except for type
+
+```dart
+  PlutoColumn(
+    title: 'your column title',
+    field: 'your_column_field_name',
+    type: PlutoColumnType.select(['item1', 'item2', 'item3'], readOnly: false),
+    width: 200,
+    fixed: PlutoColumnFixed.Left,
+    sort: PlutoColumnSort.None,
+    enableDraggable: true,
+    enableSorting: true,
+    enableContextMenu: true,
+  ),
+```
+* type (required) : Set the column type.
+  - first parameter(List\<dynamic\>) required : Items in the list to select.
+  - readOnly : Whether to modify. (default false)
+
+## Datetime column
+> Same as Text column except for type.  
+> Only date selection is still possible. Time selection is planned for development.
+
+```dart
+  PlutoColumn(
+    title: 'your column title',
+    field: 'your_column_field_name',
+    type: PlutoColumnType.datetime(
+      startDate: DateTime(2020, 1, 1),
+      endDate: DateTime(2020, 12, 31),
+      readOnly: false,
+      format: 'yyyy-MM-dd',
+      applyFormatOnInit: true,
+    ),
+    width: 200,
+    fixed: PlutoColumnFixed.Left,
+    sort: PlutoColumnSort.None,
+    enableDraggable: true,
+    enableSorting: true,
+    enableContextMenu: true,
+  ),
+```
+* type (required) : Set the column type.
+  - startDate : Setting startDate specifies the start date, If not set, infinite scrolling to the previous date is possible.
+  - endDate : Setting endDate specifies the end date, If not set, infinite scrolling to future dates is possible.
+  - readOnly : Whether to modify. (default false)
+  - format : [intl DateFormat](https://pub.dev/documentation/intl/latest/intl/DateFormat-class.html)
+  - applyFormatOnInit : Convert the initial value to fit the Format. (default true)
