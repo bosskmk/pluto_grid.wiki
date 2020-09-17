@@ -72,15 +72,14 @@
   - first parameter(List\<dynamic\>) required : Items in the list to select.
   - readOnly : Whether to modify. (default false)
 
-## Datetime column
+## Date column
 > Same as Text column except for type.  
-> Only date selection is still possible. Time selection is planned for development.
 
 ```dart
   PlutoColumn(
     title: 'your column title',
     field: 'your_column_field_name',
-    type: PlutoColumnType.datetime(
+    type: PlutoColumnType.date(
       startDate: DateTime(2020, 1, 1),
       endDate: DateTime(2020, 12, 31),
       readOnly: false,
@@ -101,3 +100,24 @@
   - readOnly : Whether to modify. (default false)
   - format : [intl DateFormat](https://pub.dev/documentation/intl/latest/intl/DateFormat-class.html)
   - applyFormatOnInit : Convert the initial value to fit the Format. (default true)
+
+## Time column
+> Same as Text column except for type.  
+
+```dart
+  PlutoColumn(
+    title: 'your column title',
+    field: 'your_column_field_name',
+    type: PlutoColumnType.time(
+      readOnly: false,
+    ),
+    width: 200,
+    fixed: PlutoColumnFixed.Left,
+    sort: PlutoColumnSort.None,
+    enableDraggable: true,
+    enableSorting: true,
+    enableContextMenu: true,
+  ),
+```
+* type (required) : Set the column type.
+  - readOnly : Whether to modify. (default false)
