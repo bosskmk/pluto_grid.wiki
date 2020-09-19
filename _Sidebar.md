@@ -3,3 +3,4 @@
 * [Column definition](https://github.com/bosskmk/pluto_grid/wiki/column-definition)
 * [Row & Cell definition](https://github.com/bosskmk/pluto_grid/wiki/row-cell-definition)
 * [Add and Remove Row](https://github.com/bosskmk/pluto_grid/wiki/add-and-remove-row)
+* [Handling focus for other focus widgets](https://github.com/bosskmk/pluto_grid/wiki/Handling-Focus-for-other-focus-widgets.) 
