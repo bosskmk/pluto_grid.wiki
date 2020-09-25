@@ -1,5 +1,6 @@
 * [Home](https://github.com/bosskmk/pluto_grid/wiki)
 * [Quick start](https://github.com/bosskmk/pluto_grid/wiki/quick-start)
+* [Configuration](https://github.com/bosskmk/pluto_grid/wiki/Configuration)
 * [Column definition](https://github.com/bosskmk/pluto_grid/wiki/column-definition)
 * [Row & Cell definition](https://github.com/bosskmk/pluto_grid/wiki/row-cell-definition)
 * [Add and Remove Row](https://github.com/bosskmk/pluto_grid/wiki/add-and-remove-row)
