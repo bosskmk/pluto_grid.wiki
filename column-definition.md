@@ -8,6 +8,7 @@
       defaultValue: '',
     ),
     width: 200,
+    textAlign: PlutoColumnTextAlign.Left,
     fixed: PlutoColumnFixed.Left,
     sort: PlutoColumnSort.None,
     enableDraggable: true,
@@ -21,6 +22,7 @@
   - readOnly : Whether to modify. (default false)
   - defaultValue : Default value when new cells are added. (default '')
 * width : default 200. (minimum 80)
+* textAlign: default Left,
 * fixed : PlutoColumnFixed.Left, PlutoColumnFixed.Right, PlutoColumnFixed.None(default)
 * sort : PlutoColumnSort.Ascending, PlutoColumnSort.Descending, PlutoColumnSort.None(default)
 * enableDraggable : Drag the column to change its position.(default true)
@@ -42,6 +44,7 @@
       applyFormatOnInit: true,
     ),
     width: 200,
+    textAlign: PlutoColumnTextAlign.Left,
     fixed: PlutoColumnFixed.Left,
     sort: PlutoColumnSort.None,
     enableDraggable: true,
@@ -65,6 +68,7 @@
     field: 'your_column_field_name',
     type: PlutoColumnType.select(['item1', 'item2', 'item3'], readOnly: false, defaultValue: ''),
     width: 200,
+    textAlign: PlutoColumnTextAlign.Left,
     fixed: PlutoColumnFixed.Left,
     sort: PlutoColumnSort.None,
     enableDraggable: true,
@@ -93,6 +97,7 @@
       applyFormatOnInit: true,
     ),
     width: 200,
+    textAlign: PlutoColumnTextAlign.Left,
     fixed: PlutoColumnFixed.Left,
     sort: PlutoColumnSort.None,
     enableDraggable: true,
@@ -120,6 +125,7 @@
       defaultValue: '00:00',
     ),
     width: 200,
+    textAlign: PlutoColumnTextAlign.Left,
     fixed: PlutoColumnFixed.Left,
     sort: PlutoColumnSort.None,
     enableDraggable: true,
