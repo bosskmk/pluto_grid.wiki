@@ -23,7 +23,7 @@ child: PlutoGrid(
 
 * bool enableColumnBorder : Vertical line between columns.
 * Color gridBackgroundColor : Grid background color.
-* Color gridBorderColor : Grid border color. (Grid outline color, Fixed column division line color)
+* Color gridBorderColor : Grid border color. (Grid outline color, Frozen column division line color)
 * Color activatedColor : Activated Color. (Current or Selected row, cell)
 * Color activatedBorderColor : Activated Border Color. (Current cell)
 * Color borderColor : Row border color. (horizontal row border, vertical column border)
