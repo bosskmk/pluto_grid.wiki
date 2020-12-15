@@ -1,7 +1,9 @@
+### English
 * [Home](https://github.com/bosskmk/pluto_grid/wiki)
-* [Quick start](https://github.com/bosskmk/pluto_grid/wiki/quick-start)
-* [Configuration](https://github.com/bosskmk/pluto_grid/wiki/Configuration)
-* [Column definition](https://github.com/bosskmk/pluto_grid/wiki/column-definition)
-* [Row & Cell definition](https://github.com/bosskmk/pluto_grid/wiki/row-cell-definition)
-* [Add and Remove Row](https://github.com/bosskmk/pluto_grid/wiki/add-and-remove-row)
-* [Handling focus for other focus widgets](https://github.com/bosskmk/pluto_grid/wiki/Handling-Focus-for-other-focus-widgets.) 
+* [Quick start](https://github.com/bosskmk/pluto_grid/quick_start/English)
+* Coming soon
+
+### 한국어
+* [홈](https://github.com/bosskmk/pluto_grid/Home-korean)
+* [빠른 시작](https://github.com/bosskmk/pluto_grid/quick_start/Korean)
+* 곧 업데이트
