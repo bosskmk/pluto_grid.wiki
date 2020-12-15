@@ -19,7 +19,7 @@ var grid = PlutoGrid(
 
 ### List of properties that can be added
 
-|Property name|Explanation|
+|Property name|Description|
 |:---|:---|
 |enableColumnBorder|Activate the vertical line between the column and the column.|
 |gridBackgroundColor|Set color on grid background.|
