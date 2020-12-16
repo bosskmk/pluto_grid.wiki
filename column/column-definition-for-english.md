@@ -1,6 +1,6 @@
-### Column type and setting
+### Column type and definition
 
-> This is a description of column types and settings.  
+> This is a description of column types and definitions.  
 > Refer to the [intl](https://pub.dev/packages/intl) package for the format to be set in date or number.
 
 <br>
@@ -29,9 +29,9 @@ var columns = [
 >
 > All types have `readOnly` and `defaultValue` properties.
 >
-> `readOnly` cannot be modified by the user. However, it can be forcibly modified by using the `changeCellValue` method of `stateManager`.
+> `readOnly` cannot be modified by the user. However, it can be forcibly modified by using the `changeCellValue` method of `PlutoStateManager`.
 >
-> The `defaultValue` becomes the default value when adding a new row using the `getNewRow, prependNewRows, and appendNewRows` methods of `stateManager`.
+> The `defaultValue` becomes the default value when adding a new row using the `getNewRow, prependNewRows, and appendNewRows` methods of `PlutoStateManager`.
 
 <br>
 
@@ -97,9 +97,9 @@ var columns = [
 
 <br>
 
-### Column setting
+### Column definition
 
-> You can set properties when setting columns.
+> You can set properties when defining a column.
 
 ```dart
 var columns = [
@@ -119,12 +119,12 @@ var columns = [
 
 <br>
 
-#### List of column properties that can be added
+#### List of column properties
 
 |Property name|Description|
 |:---|:---|
 |title|Set the text displayed in the column.|
-|field|Set the field name of the column. Each column must set a unique value. Used as a key when setting a row.|
+|field|Set the field name of the column. Each column must set a unique value. Used as key when defining row.|
 |type|This is the type of column described above.|
 |width|Set the width of the column.|
 |minWidth|This is the minimum width available when the user changes the width of the column.|
@@ -136,7 +136,7 @@ var columns = [
 |renderer|When outputting cells, you can insert any icon, button, or image you want.|
 |enableColumnDrag|You can change the position of the column by dragging the column title left or right.|
 |enableRowDrag|An icon for dragging the row appears at the beginning of the cell. You can drag it up or down to change the row position. However, when the filter is set or sorted, the icon disappears and cannot be dragged. You can also select multiple rows and drag them all at once in the `Selecting.row` mode.|
-|enableRowChecked|A check box appears to the left of the cell. A check box appears in the column to check all of them. You can access the selected or unselected rows with the `checkedRows` and `unCheckedRows` properties of the `stateManager`.|
+|enableRowChecked|A check box appears to the left of the cell. A check box appears in the column to check all of them. You can access the selected or unselected rows with the `checkedRows` and `unCheckedRows` properties of the `PlutoStateManager`.|
 |enableSorting|Allows users to sort by tapping on a column heading.|
 |enableContextMenu|Activate the menu on the right side of the column. When you tap the menu icon, a menu appears.|
 |enableFilterMenuItem|Activate the filtering related menu while the column menu is activated.|
