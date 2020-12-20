@@ -40,41 +40,52 @@ var grid = PlutoGrid(
 |enterKeyAction|엔터키의 동작을 설정 합니다.|
 |localeText|그리드 내의 텍스트를 설정 합니다.|
 |scrollbarConfig|스크롤 바의 설정을 설정 합니다.|
-|columnFilters|Column 에 필터를 설정 합니다.|
+|columnFilterConfig|Column 에 필터를 설정 합니다.|
 
 <br>
 
 ### 상세 설명
 
-#### columnFilters
+#### columnFilterConfig
 
-> columnFilters 속성에 배열로 필터를 전달 할 수 있습니다.
+> columnFilterConfig 의 filters 속성에 배열로 필터를 전달 할 수 있습니다.
+> columnFilterConfig 의 resolveDefaultColumnFilter 속성에 콜백 함수를 정의하면 각 컬럼마다 기본 필터를 다르게 지정 할 수 있습니다.
 
 ```dart
-class YourCustomFilter implements PlutoFilterType {
-  @override
-  get compare => (dynamic base, dynamic search) =>
-      base.toString().contains(search.toString());
+class ClassYouImplemented implements PlutoFilterType {
+  String get title => 'Custom contains';
 
-  @override
-  String get title => 'Custom filter';
+  get compare => ({
+    String base,
+    String search,
+    PlutoColumn column,
+  }) {
+    var keys = search.split(',').map((e) => e.toUpperCase()).toList();
+
+    return keys.contains(base.toUpperCase());
+  };
+
+  const ClassYouImplemented();
 }
 
-var grid = PlutoGrid(
-  columns: myData.columns,
-  rows: myData.rows,
-  configuration: PlutoConfiguration(
-    columnFilters: [
-      // Basic column filter
-      PlutoFilterTypeContains(),
-      PlutoFilterTypeEquals(),
-      PlutoFilterTypeStartsWith(),
-      PlutoFilterTypeEndsWith(),
-      // Custom filter
-      YourCustomFilter(),
-      // ...
-    ],
-    // ...
-  ),
+var filterConfig = PlutoColumnFilterConfig(
+  filters: const [
+    ...FilterHelper.defaultFilters,
+    // custom filter
+    ClassYouImplemented(),
+  ],
+  resolveDefaultColumnFilter: (column, resolver) {
+    if (column.field == 'text') {
+      return resolver<PlutoFilterTypeContains>();
+    } else if (column.field == 'number') {
+      return resolver<PlutoFilterTypeGreaterThan>();
+    } else if (column.field == 'date') {
+      return resolver<PlutoFilterTypeLessThan>();
+    } else if (column.field == 'select') {
+      return resolver<ClassYouImplemented>();
+    }
+
+    return resolver<PlutoFilterTypeContains>();
+  },
 );
 ```

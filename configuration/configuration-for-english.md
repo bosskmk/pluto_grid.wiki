@@ -40,41 +40,52 @@ var grid = PlutoGrid(
 |enterKeyAction|Set the operation of the Enter key.|
 |localeText|Set the text within the grid.|
 |scrollbarConfig|Set the settings of the scroll bar.|
-|columnFilters|Set the filter on the column.|
+|columnFilterConfig|Set the filter on the column.|
 
 <br>
 
 ### Detailed description
 
-#### columnFilters
+#### columnFilterConfig
 
-> You can pass filters as an array in the columnFilters property.
+> Set by passing filters as an array to the filters property of columnFilterConfig.  
+> If you define a callback function in the resolveDefaultColumnFilter property of columnFilterConfig, you can specify different default filters for each column.
 
 ```dart
-class YourCustomFilter implements PlutoFilterType {
-  @override
-  get compare => (dynamic base, dynamic search) =>
-      base.toString().contains(search.toString());
+class ClassYouImplemented implements PlutoFilterType {
+  String get title => 'Custom contains';
 
-  @override
-  String get title => 'Custom filter';
+  get compare => ({
+    String base,
+    String search,
+    PlutoColumn column,
+  }) {
+    var keys = search.split(',').map((e) => e.toUpperCase()).toList();
+
+    return keys.contains(base.toUpperCase());
+  };
+
+  const ClassYouImplemented();
 }
 
-var grid = PlutoGrid(
-  columns: myData.columns,
-  rows: myData.rows,
-  configuration: PlutoConfiguration(
-    columnFilters: [
-      // Basic column filter
-      PlutoFilterTypeContains(),
-      PlutoFilterTypeEquals(),
-      PlutoFilterTypeStartsWith(),
-      PlutoFilterTypeEndsWith(),
-      // Custom filter
-      YourCustomFilter(),
-      // ...
-    ],
-    // ...
-  ),
+var filterConfig = PlutoColumnFilterConfig(
+  filters: const [
+    ...FilterHelper.defaultFilters,
+    // custom filter
+    ClassYouImplemented(),
+  ],
+  resolveDefaultColumnFilter: (column, resolver) {
+    if (column.field == 'text') {
+      return resolver<PlutoFilterTypeContains>();
+    } else if (column.field == 'number') {
+      return resolver<PlutoFilterTypeGreaterThan>();
+    } else if (column.field == 'date') {
+      return resolver<PlutoFilterTypeLessThan>();
+    } else if (column.field == 'select') {
+      return resolver<ClassYouImplemented>();
+    }
+
+    return resolver<PlutoFilterTypeContains>();
+  },
 );
 ```
