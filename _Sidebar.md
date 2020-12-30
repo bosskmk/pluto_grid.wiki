@@ -1,7 +1,7 @@
 ### English
 * [Home](https://github.com/bosskmk/pluto_grid/wiki)
 * [Quick start](https://github.com/bosskmk/pluto_grid/wiki/quick-start-for-english)
-* [PlutoStateManager](https://github.com/bosskmk/pluto_grid/wiki/pluto-state-manager-for-english)
+* [PlutoGridStateManager](https://github.com/bosskmk/pluto_grid/wiki/pluto-state-manager-for-english)
 * [Configuration](https://github.com/bosskmk/pluto_grid/wiki/configuration-for-english)
 * [Column Type and definition](https://github.com/bosskmk/pluto_grid/wiki/column-definition-for-english)
 * [Row and Cell definition](https://github.com/bosskmk/pluto_grid/wiki/row-and-cell-definition-for-english)
@@ -10,7 +10,7 @@
 ### 한국어
 * [홈](https://github.com/bosskmk/pluto_grid/wiki/Home-for-korean)
 * [빠른 시작](https://github.com/bosskmk/pluto_grid/wiki/quick-start-for-korean)
-* [PlutoStateManager](https://github.com/bosskmk/pluto_grid/wiki/pluto-state-manager-for-korean)
+* [PlutoGridStateManager](https://github.com/bosskmk/pluto_grid/wiki/pluto-state-manager-for-korean)
 * [설정](https://github.com/bosskmk/pluto_grid/wiki/configuration-for-korean)
 * [Column 종류 및 정의](https://github.com/bosskmk/pluto_grid/wiki/column-definition-for-korean)
 * [Row & Cell 정의](https://github.com/bosskmk/pluto_grid/wiki/row-and-cell-definition-for-korean)

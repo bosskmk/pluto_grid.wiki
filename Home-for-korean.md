@@ -14,7 +14,7 @@
 
 <br>
 
-### [Demo Web](https://bosskmk.github.io/pluto_grid/build/preview/index.html)
+### [Demo Web](https://bosskmk.github.io/pluto_grid/build/web)
 
 > 기능을 시험해 보는 가장 빠른 방법은 데모 웹을 클릭하는 것 입니다.  
 

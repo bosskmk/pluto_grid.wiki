@@ -37,7 +37,7 @@ var row = PlutoRow(
 |:---|:---|
 |cells|Column 의 수 만큼 cells 의 key-value 쌍을 정의 해야 합니다.|
 |sortIdx|각 Row 가 정렬 되지 않았을 때의 정렬 순서를 정합니다. 전달 하지 않아도 리스트의 순서에 맞게 입력 됩니다.|
-|checked|체크박스가 체크 되도록 설정 합니다. `PlutoColum` 의 `enableRowChecked` 속성이 활성화 되어 있는 경우에만 유효 합니다. `PlutoGrid` 가 이미 시작 된 이후에 체크박스의 값을 변경 하려면 `PlutoStateManager` 의 `toggleAllRowChecked` 메소드를 사용해야 UI에 바로 반영이 됩니다.|
+|checked|체크박스가 체크 되도록 설정 합니다. `PlutoColum` 의 `enableRowChecked` 속성이 활성화 되어 있는 경우에만 유효 합니다. `PlutoGrid` 가 이미 시작 된 이후에 체크박스의 값을 변경 하려면 `PlutoGridStateManager` 의 `toggleAllRowChecked` 메소드를 사용해야 UI에 바로 반영이 됩니다.|
 
 <br>
 

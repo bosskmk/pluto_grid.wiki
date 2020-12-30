@@ -1,6 +1,6 @@
 ### Configuration
 
-> When creating PlutoGrid you can change its settings by passing PlutoConfiguration in the configuration property.
+> When creating PlutoGrid you can change its settings by passing PlutoGridConfiguration in the configuration property.
 
 <br>
 
@@ -8,7 +8,7 @@
 var grid = PlutoGrid(
   columns: myData.columns,
   rows: myData.rows,
-  configuration: PlutoConfiguration(
+  configuration: PlutoGridConfiguration(
     enableColumnBorder: true,
     // ...
   ),

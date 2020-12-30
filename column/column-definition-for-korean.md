@@ -29,9 +29,9 @@ var columns = [
 >
 > 모든 type 에는 `readOnly` 와 `defaultValue` 속성이 존재 합니다.  
 >
-> `readOnly` 는 사용자가 수정 할 수 없습니다. 단, `PlutoStateManager` 의 `changeCellValue` 메소드를 사용하면 강제로 수정 할 수 있습니다.
+> `readOnly` 는 사용자가 수정 할 수 없습니다. 단, `PlutoGridStateManager` 의 `changeCellValue` 메소드를 사용하면 강제로 수정 할 수 있습니다.
 >
-> `defaultValue` 는 `PlutoStateManager` 의 `getNewRow, prependNewRows, appendNewRows` 메소드 등을 사용하여 새로운 행을 추가 할 때 기본 값이 됩니다.
+> `defaultValue` 는 `PlutoGridStateManager` 의 `getNewRow, prependNewRows, appendNewRows` 메소드 등을 사용하여 새로운 행을 추가 할 때 기본 값이 됩니다.
 
 <br>
 
@@ -136,7 +136,7 @@ var columns = [
 |renderer|셀을 출력 할 때 원하는 아이콘이나 버튼, 이미지 등을 삽입 할 수 있습니다.|
 |enableColumnDrag|Column 제목을 좌우로 드래그 하여 Column 의 위치를 변경 할 수 있습니다.|
 |enableRowDrag|행을 드래그 할 수 있는 아이콘이 셀의 앞부분에 나타납니다. 그것을 위 또는 아래로 드래그 하여 행 위치를 변경 할 수 있습니다. 단, 필터가 설정 되거나 정렬이 된 상태에서는 아이콘이 사라지며 드래그 할 수 없습니다. `Selecting.row` 모드에서 복수의 행을 선택하여 한번에 모두 드래그 할 수도 있습니다.|
-|enableRowChecked|셀의 앞부분에 체크박스가 나타납니다. Column 에는 전체를 체크 할 수 있는 체크박스가 나타납니다. `PlutoStateManager` 의 `checkedRows`, `unCheckedRows` 속성으로 선택 되거나 선택 되지 않은 행들을 접근 할 수 있습니다.|
+|enableRowChecked|셀의 앞부분에 체크박스가 나타납니다. Column 에는 전체를 체크 할 수 있는 체크박스가 나타납니다. `PlutoGridStateManager` 의 `checkedRows`, `unCheckedRows` 속성으로 선택 되거나 선택 되지 않은 행들을 접근 할 수 있습니다.|
 |enableSorting|Column 제목을 탭하여 정렬 할 수 있도록 허용 합니다.|
 |enableContextMenu|Column 우측의 메뉴를 활성화 합니다. 메뉴 아이콘을 탭하면 메뉴가 나타납니다.|
 |enableFilterMenuItem|Column 메뉴가 활성화 된 상태에서 필터링 관련 메뉴를 활성화 합니다.|

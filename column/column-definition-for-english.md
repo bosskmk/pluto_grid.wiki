@@ -29,9 +29,9 @@ var columns = [
 >
 > All types have `readOnly` and `defaultValue` properties.
 >
-> `readOnly` cannot be modified by the user. However, it can be forcibly modified by using the `changeCellValue` method of `PlutoStateManager`.
+> `readOnly` cannot be modified by the user. However, it can be forcibly modified by using the `changeCellValue` method of `PlutoGridStateManager`.
 >
-> The `defaultValue` becomes the default value when adding a new row using the `getNewRow, prependNewRows, and appendNewRows` methods of `PlutoStateManager`.
+> The `defaultValue` becomes the default value when adding a new row using the `getNewRow, prependNewRows, and appendNewRows` methods of `PlutoGridStateManager`.
 
 <br>
 
@@ -136,7 +136,7 @@ var columns = [
 |renderer|When outputting cells, you can insert any icon, button, or image you want.|
 |enableColumnDrag|You can change the position of the column by dragging the column title left or right.|
 |enableRowDrag|An icon for dragging the row appears at the beginning of the cell. You can drag it up or down to change the row position. However, when the filter is set or sorted, the icon disappears and cannot be dragged. You can also select multiple rows and drag them all at once in the `Selecting.row` mode.|
-|enableRowChecked|A check box appears to the left of the cell. A check box appears in the column to check all of them. You can access the selected or unselected rows with the `checkedRows` and `unCheckedRows` properties of the `PlutoStateManager`.|
+|enableRowChecked|A check box appears to the left of the cell. A check box appears in the column to check all of them. You can access the selected or unselected rows with the `checkedRows` and `unCheckedRows` properties of the `PlutoGridStateManager`.|
 |enableSorting|Allows users to sort by tapping on a column heading.|
 |enableContextMenu|Activate the menu on the right side of the column. When you tap the menu icon, a menu appears.|
 |enableFilterMenuItem|Activate the filtering related menu while the column menu is activated.|

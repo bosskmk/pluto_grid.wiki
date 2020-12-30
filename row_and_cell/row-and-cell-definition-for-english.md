@@ -37,7 +37,7 @@ var row = PlutoRow(
 |:---|:---|
 |cells|You must define key-value pairs of cells as many as the number of columns.|
 |sortIdx|Set the sort order when each row is not sorted. It is entered in the order of the list even if it is not delivered.|
-|checked|Set the checkbox to be checked. It is valid only when the `enableRowChecked` property of `PlutoColum` is activated. If you want to change the value of the checkbox after `PlutoGrid` has already started, you must use the `toggleAllRowChecked` method of `PlutoStateManager` to be immediately reflected in the UI.|
+|checked|Set the checkbox to be checked. It is valid only when the `enableRowChecked` property of `PlutoColum` is activated. If you want to change the value of the checkbox after `PlutoGrid` has already started, you must use the `toggleAllRowChecked` method of `PlutoGridStateManager` to be immediately reflected in the UI.|
 
 <br>
 
