@@ -140,7 +140,10 @@ var columns = [
 |enableSorting|Column 제목을 탭하여 정렬 할 수 있도록 허용 합니다.|
 |enableContextMenu|Column 우측의 메뉴를 활성화 합니다. 메뉴 아이콘을 탭하면 메뉴가 나타납니다.|
 |enableFilterMenuItem|Column 메뉴가 활성화 된 상태에서 필터링 관련 메뉴를 활성화 합니다.|
+|enableHideColumnMenuItem - v.1.1.0|Column 메뉴가 활성화 된 상태에서 컬럼 숨기기 메뉴를 활성화 합니다.|
+|enableSetColumnsMenuItem - v.1.1.0|Column 메뉴가 활성화 된 상태에서 컬럼 설정 메뉴를 활성화 합니다.|
 |enableEditingMode|셀을 탭하거나 엔터키를 입력 할 때 편집 상태로 변경 할 수 있습니다.|
+|hide - v.1.1.0|컬럼을 숨기거나 노출 시킵니다.|
 
 <br>
 

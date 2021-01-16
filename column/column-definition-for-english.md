@@ -140,7 +140,10 @@ var columns = [
 |enableSorting|Allows users to sort by tapping on a column heading.|
 |enableContextMenu|Activate the menu on the right side of the column. When you tap the menu icon, a menu appears.|
 |enableFilterMenuItem|Activate the filtering related menu while the column menu is activated.|
+|enableHideColumnMenuItem - v.1.1.0|Activate the column hide menu while the Column menu is activated.|
+|enableSetColumnsMenuItem - v.1.1.0|Activate the column setting menu while the column menu is activated.|
 |enableEditingMode|You can change to the edit state when you tap a cell or press Enter.|
+|hide - v.1.1.0|Hide or un-hide the column.|
 
 <br>
 
