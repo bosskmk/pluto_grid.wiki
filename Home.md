@@ -1,6 +1,6 @@
 ### PlutoGrid Documentation.
 
-> v1.1.0 : Latest version referenced by the document
+> v2.4.1 : Latest version referenced by the document
 
 <br>
 

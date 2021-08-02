@@ -6,7 +6,7 @@
 * [Column Type and definition](https://github.com/bosskmk/pluto_grid/wiki/column-definition-for-english)
 * [Column hiding](https://github.com/bosskmk/pluto_grid/wiki/column-hiding-for-english)
 * [Row and Cell definition](https://github.com/bosskmk/pluto_grid/wiki/row-and-cell-definition-for-english)
-* Coming soon
+* [Pagination](https://github.com/bosskmk/pluto_grid/wiki/row-pagination-for-english)
 
 ### 한국어
 * [홈](https://github.com/bosskmk/pluto_grid/wiki/Home-for-korean)
@@ -16,4 +16,4 @@
 * [Column 종류 및 정의](https://github.com/bosskmk/pluto_grid/wiki/column-definition-for-korean)
 * [Column 숨기기](https://github.com/bosskmk/pluto_grid/wiki/column-hiding-for-korean)
 * [Row & Cell 정의](https://github.com/bosskmk/pluto_grid/wiki/row-and-cell-definition-for-korean)
-* 곧 업데이트
+* [페이지네이션](https://github.com/bosskmk/pluto_grid/wiki/row-pagination-for-korean)
