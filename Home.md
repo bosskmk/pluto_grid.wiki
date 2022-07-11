@@ -1,3 +1,11 @@
+# This document is no longer updated.
+The latest documentation will be updated at the link below.  
+https://pluto.weblaze.dev/
+<br>
+<br>
+<br>
+<br>
+  
 ### PlutoGrid Documentation.
 
 > v2.7.0 : Latest version referenced by the document
